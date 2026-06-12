@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 300 200">
+  <defs>
+    <linearGradient id="rgbEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#35e7ff"/>
+      <stop offset="52%" stop-color="#6975ff"/>
+      <stop offset="100%" stop-color="#c83cff"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto">
+      <path d="M0,0 L4,2 L0,4 Z" fill="#dddddd"/>
+    </marker>
+    <style>
+      .plate { fill: #1e1e1e; stroke: #4d4d4d; stroke-width: 0.8; }
+      .brush { stroke: #363636; stroke-width: 0.22; opacity: 0.7; }
+      .button { fill: #eeeeee; stroke: #202020; stroke-width: 1.4; }
+      .button-dark { fill: #747474; stroke: #202020; stroke-width: 1.4; }
+      .ring { fill: none; stroke: #111111; stroke-width: 2.4; opacity: 0.9; }
+      .small { fill: #777777; stroke: #111111; stroke-width: 0.8; }
+      .screw { fill: #111111; stroke: #a7a7a7; stroke-width: 0.8; }
+      .dim { stroke: #dddddd; stroke-width: 0.55; marker-start: url(#arrow); marker-end: url(#arrow); }
+      .guide { stroke: #7a7a7a; stroke-width: 0.35; stroke-dasharray: 2 1.2; }
+      .label { fill: #eeeeee; font-family: Arial, "Microsoft YaHei", sans-serif; font-size: 4px; }
+      .note { fill: #cfcfcf; font-family: Arial, "Microsoft YaHei", sans-serif; font-size: 3.2px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="300" height="200" fill="#101010"/>
+
+  <rect x="6" y="6" width="288" height="188" rx="7" class="plate"/>
+  <path d="M9 187 H291" stroke="url(#rgbEdge)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M291 18 V184" stroke="#9f43ff" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+
+  <g>
+    <line x1="18" y1="20" x2="282" y2="20" class="brush"/>
+    <line x1="18" y1="26" x2="282" y2="26" class="brush"/>
+    <line x1="18" y1="32" x2="282" y2="32" class="brush"/>
+    <line x1="18" y1="38" x2="282" y2="38" class="brush"/>
+    <line x1="18" y1="44" x2="282" y2="44" class="brush"/>
+    <line x1="18" y1="50" x2="282" y2="50" class="brush"/>
+    <line x1="18" y1="56" x2="282" y2="56" class="brush"/>
+    <line x1="18" y1="62" x2="282" y2="62" class="brush"/>
+    <line x1="18" y1="68" x2="282" y2="68" class="brush"/>
+    <line x1="18" y1="74" x2="282" y2="74" class="brush"/>
+    <line x1="18" y1="80" x2="282" y2="80" class="brush"/>
+    <line x1="18" y1="86" x2="282" y2="86" class="brush"/>
+    <line x1="18" y1="92" x2="282" y2="92" class="brush"/>
+    <line x1="18" y1="98" x2="282" y2="98" class="brush"/>
+    <line x1="18" y1="104" x2="282" y2="104" class="brush"/>
+    <line x1="18" y1="110" x2="282" y2="110" class="brush"/>
+    <line x1="18" y1="116" x2="282" y2="116" class="brush"/>
+    <line x1="18" y1="122" x2="282" y2="122" class="brush"/>
+    <line x1="18" y1="128" x2="282" y2="128" class="brush"/>
+    <line x1="18" y1="134" x2="282" y2="134" class="brush"/>
+    <line x1="18" y1="140" x2="282" y2="140" class="brush"/>
+    <line x1="18" y1="146" x2="282" y2="146" class="brush"/>
+    <line x1="18" y1="152" x2="282" y2="152" class="brush"/>
+    <line x1="18" y1="158" x2="282" y2="158" class="brush"/>
+    <line x1="18" y1="164" x2="282" y2="164" class="brush"/>
+    <line x1="18" y1="170" x2="282" y2="170" class="brush"/>
+    <line x1="18" y1="176" x2="282" y2="176" class="brush"/>
+  </g>
+
+  <g>
+    <circle cx="17" cy="17" r="3.1" class="screw"/><line x1="15" y1="17" x2="19" y2="17" stroke="#a7a7a7" stroke-width="0.5"/>
+    <circle cx="150" cy="17" r="3.1" class="screw"/><line x1="148" y1="17" x2="152" y2="17" stroke="#a7a7a7" stroke-width="0.5"/>
+    <circle cx="283" cy="17" r="3.1" class="screw"/><line x1="281" y1="17" x2="285" y2="17" stroke="#a7a7a7" stroke-width="0.5"/>
+    <circle cx="17" cy="183" r="3.1" class="screw"/><line x1="15" y1="183" x2="19" y2="183" stroke="#a7a7a7" stroke-width="0.5"/>
+    <circle cx="150" cy="183" r="3.1" class="screw"/><line x1="148" y1="183" x2="152" y2="183" stroke="#a7a7a7" stroke-width="0.5"/>
+    <circle cx="283" cy="183" r="3.1" class="screw"/><line x1="281" y1="183" x2="285" y2="183" stroke="#a7a7a7" stroke-width="0.5"/>
+  </g>
+
+  <g id="function-buttons">
+    <circle cx="24" cy="25" r="4.2" class="small"/>
+    <circle cx="43" cy="25" r="4.2" fill="#2e2e2e" stroke="#111111" stroke-width="0.8"/>
+    <circle cx="63" cy="25" r="4.2" fill="#9d9d9d" stroke="#111111" stroke-width="0.8"/>
+    <circle cx="83" cy="25" r="4.2" fill="#bcbcbc" stroke="#111111" stroke-width="0.8"/>
+    <circle cx="103" cy="25" r="4.2" fill="#777777" stroke="#111111" stroke-width="0.8"/>
+    <circle cx="122" cy="25" r="4.2" fill="#eeeeee" stroke="#111111" stroke-width="0.8"/>
+    <text x="21" y="39" class="note">功能键 x6，按旧图左上排布</text>
+  </g>
+
+  <g id="movement-buttons">
+    <circle cx="71" cy="60" r="13.5" class="ring"/><circle cx="71" cy="60" r="12" class="button-dark"/>
+    <circle cx="101" cy="60" r="13.5" class="ring"/><circle cx="101" cy="60" r="12" class="button"/>
+    <circle cx="126" cy="72" r="13.5" class="ring"/><circle cx="126" cy="72" r="12" class="button-dark"/>
+    <circle cx="140" cy="124" r="16.5" class="ring"/><circle cx="140" cy="124" r="15" class="button-dark"/>
+    <text x="66" y="39" class="note">移动键照旧图交错</text>
+  </g>
+
+  <g id="action-buttons">
+    <circle cx="154" cy="60" r="13.5" class="ring"/><circle cx="154" cy="60" r="12" class="button"/>
+    <circle cx="178" cy="48" r="13.5" class="ring"/><circle cx="178" cy="48" r="12" class="button"/>
+    <circle cx="207" cy="50" r="13.5" class="ring"/><circle cx="207" cy="50" r="12" class="button"/>
+    <circle cx="237" cy="52" r="13.5" class="ring"/><circle cx="237" cy="52" r="12" class="button"/>
+    <circle cx="150" cy="88" r="13.5" class="ring"/><circle cx="150" cy="88" r="12" class="button"/>
+    <circle cx="178" cy="78" r="13.5" class="ring"/><circle cx="178" cy="78" r="12" class="button"/>
+    <circle cx="207" cy="78" r="13.5" class="ring"/><circle cx="207" cy="78" r="12" class="button"/>
+    <circle cx="235" cy="82" r="13.5" class="ring"/><circle cx="235" cy="82" r="12" class="button-dark"/>
+    <text x="171" y="31" class="note">动作键照旧图紧凑排布</text>
+  </g>
+
+  <rect x="232" y="190" width="24" height="4" rx="1.5" fill="#101010" stroke="#b5b5b5" stroke-width="0.45"/>
+  <text x="227" y="185" class="note">前侧 USB-C</text>
+
+  <rect x="28" y="154" width="22" height="8" rx="2" fill="#292929" stroke="#a4a4a4" stroke-width="0.5"/>
+  <text x="24" y="170" class="note">Tournament Lock</text>
+
+  <line x1="6" y1="3" x2="294" y2="3" class="dim"/>
+  <text x="139" y="2" class="label">300 mm</text>
+  <line x1="297" y1="6" x2="297" y2="194" class="dim"/>
+  <text x="286" y="103" class="label" transform="rotate(90 286 103)">200 mm</text>
+
+  <line x1="150" y1="6" x2="150" y2="194" class="guide"/>
+  <line x1="6" y1="100" x2="294" y2="100" class="guide"/>
+  <text x="12" y="196" class="note">顶视结构图 / 单位：mm / v0.4 按旧 DWG 预览等比例照抄孔位</text>
+</svg>
